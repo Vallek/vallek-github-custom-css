@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Github Compact
 @namespace      github.com/openstyles/stylus
-@version        2.7.1
+@version        2.8
 @description    Github Compact style + distinctive tabs and other tweaks
 @author         Vallek
 ==/UserStyle== */
@@ -51,6 +51,9 @@
   }
   .octicon.octicon-arrow-up-right {
     margin-bottom: 0 !important;
+  }
+  #global-nav-command-palette-button {
+    height: 26px !important;
   }
   /* Center Tabs */
   nav[class^="prc-components-UnderlineWrapper"] {
